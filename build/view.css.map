@@ -1,0 +1,1 @@
+{"version":3,"file":"view.css","mappings":";;;AAAA;IACI,mBAAmB;IACnB,aAAa;IACb,kBAAkB;AACtB,C","sources":["webpack://phptojsdata/./src/view.css"],"sourcesContent":[".my-dynamic-view-css-block {\r\n    background: #0cc5de;\r\n    padding: 12px;\r\n    border-radius: 6px;\r\n}"],"names":[],"sourceRoot":""}
