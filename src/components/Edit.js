@@ -5,7 +5,7 @@ import '../editor.css';
 const Edit = ({ attributes, setAttributes }) => {
     const { content } = attributes;
 // **** useBlockProps() **** agula de
-//akne block.json aer data-title:"PHP To JS Data Block" de
+//akne block.json aer data-title:"PHP To JS Data Block" dewa kaaran
 //akne block.json aer data-type:"create-block/php-to-js-data"
 // aria-label: "Block: PHP To JS Data Block"
 // className:"block-editor-block-list__block wp-block is-selected wp-block-create-block-php-to-js-data"
